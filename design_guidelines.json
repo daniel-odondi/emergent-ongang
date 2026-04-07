@@ -1,0 +1,132 @@
+{
+  "theme": "light",
+  "archetype": "Organic & Earthy",
+  "colors": {
+    "background": {
+      "default": "#F9F8F6",
+      "paper": "#FFFFFF",
+      "muted": "#F0EBE1"
+    },
+    "primary": {
+      "DEFAULT": "#2A4D3B",
+      "foreground": "#FFFFFF",
+      "hover": "#3D6B53"
+    },
+    "accent": {
+      "terracotta": "#D47A6A",
+      "clay": "#A16550",
+      "ochre": "#D9A05B"
+    },
+    "text": {
+      "primary": "#1E1C1A",
+      "secondary": "#6B655C",
+      "muted": "#A39D93"
+    },
+    "border": {
+      "default": "#E2DCD0",
+      "focus": "#2A4D3B"
+    },
+    "chart_palette": [
+      "#2A4D3B",
+      "#D47A6A",
+      "#D9A05B",
+      "#5E735D",
+      "#A16550"
+    ]
+  },
+  "typography": {
+    "fonts": {
+      "heading": "'Work Sans', sans-serif",
+      "body": "'IBM Plex Sans', sans-serif",
+      "mono": "'IBM Plex Mono', monospace"
+    },
+    "scale": {
+      "h1": "text-4xl sm:text-5xl tracking-tight leading-none",
+      "h2": "text-2xl sm:text-3xl tracking-tight leading-tight",
+      "h3": "text-xl sm:text-2xl tracking-tight leading-snug",
+      "h4": "text-lg sm:text-xl font-medium",
+      "body": "text-base leading-relaxed",
+      "small": "text-sm leading-normal",
+      "overline": "text-xs uppercase tracking-[0.2em] font-semibold"
+    }
+  },
+  "layout_spacing": {
+    "grid_system": "Control Room Grid: grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6",
+    "container_padding": "p-6 md:p-8 lg:p-12",
+    "card_padding": "p-6",
+    "border_radius": "rounded-xl",
+    "alignment": "Left-align dense content and forms. Optical alignment for icons."
+  },
+  "components": {
+    "cards": {
+      "style": "Neumorphism (Tactile) variant. bg-white, 1px solid border-border, shadow-sm.",
+      "hover": "hover:shadow-md hover:-translate-y-0.5 transition-all duration-200"
+    },
+    "header_nav": {
+      "style": "Solid background. bg-[#F9F8F6] border-b border-[#E2DCD0]. Never transparent."
+    },
+    "buttons": {
+      "primary": "bg-[#2A4D3B] text-white hover:bg-[#3D6B53] font-medium rounded-lg px-4 py-2",
+      "secondary": "bg-[#F0EBE1] text-[#1E1C1A] hover:bg-[#E2DCD0] font-medium rounded-lg px-4 py-2",
+      "outline": "border border-[#E2DCD0] text-[#1E1C1A] hover:border-[#2A4D3B] hover:text-[#2A4D3B]"
+    },
+    "inputs": {
+      "style": "bg-white border border-[#E2DCD0] rounded-lg focus:ring-2 focus:ring-[#2A4D3B]/20 focus:border-[#2A4D3B]"
+    },
+    "tables": {
+      "style": "Shadcn Data Table, customized with subtle earthy borders, alternating row colors (bg-white and bg-[#F9F8F6]/50)"
+    },
+    "charts": {
+      "library": "Chart.js",
+      "style": "Use the chart_palette. Hide grid lines on x-axis. Use dotted grid lines on y-axis with very low opacity (#E2DCD0)."
+    }
+  },
+  "motion": {
+    "hover": "transition-all duration-200 ease-out",
+    "page_load": "staggered entrance for list items and chart bars",
+    "modals": "Fade in with subtle scale up (95% to 100%)"
+  },
+  "media": {
+    "images": {
+      "auth_hero": {
+        "url": "https://images.unsplash.com/photo-1759485683311-0bcfa34eb6b3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2ODh8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMG1pbmltYWxpc3QlMjBzYW5kJTIwdGV4dHVyZXxlbnwwfHx8fDE3NzU1Njc0MDd8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Abstract minimalist sand texture. Use as the left-side hero image for the login/registration page. Overlay with a dark gradient at the bottom if text needs to be placed on top, but best kept as purely visual.",
+        "alt": "Abstract sand texture"
+      },
+      "avatar_placeholder": {
+        "url": "https://images.unsplash.com/photo-1767175620484-1ed37931a0d1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwxfHxwb3J0cmFpdCUyMGJ1c2luZXNzJTIwcHJvZmVzc2lvbmFsJTIwbmV1dHJhbHxlbnwwfHx8fDE3NzU1Njc0MDd8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Professional neutral portrait. Use as a fallback or example avatar in the member directory.",
+        "alt": "Member avatar"
+      },
+      "community_banner": {
+        "url": "https://images.unsplash.com/photo-1775111909728-da4fe88824f5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDJ8MHwxfHNlYXJjaHwxfHxjb21tdW5pdHklMjBtZWV0aW5nJTIwZ2F0aGVyaW5nfGVufDB8fHx8MTc3NTU2NzQwM3ww&ixlib=rb-4.1.0&q=85",
+        "description": "A group of people. Good for an empty state or onboarding welcome screen.",
+        "alt": "Community gathering"
+      },
+      "brand_logo": {
+        "url": "https://images.unsplash.com/photo-1754751239256-98037d9dca34?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODd8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGxvZ28lMjBlYXJ0aHl8ZW58MHx8fHwxNzc1NTY3NDAyfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Abstract earthy painting. Crop to a circle or square and use as the temporary brand logo in the sidebar/header.",
+        "alt": "Ong'ang' Alumni Logo"
+      }
+    }
+  },
+  "accessibility_and_testing": {
+    "contrast": "Ensure all text meets minimum 4.5:1 ratio against background. Use #1E1C1A for primary text.",
+    "focus": "All interactive elements must have a visible focus ring. focus:ring-2 focus:ring-[#2A4D3B]/20",
+    "testing": "All interactive and key informational elements MUST include a data-testid attribute in kebab-case."
+  },
+  "icons": {
+    "library": "lucide-react",
+    "instructions": "Use lucide-react (already installed). Stroke width 1.5 for a clean, professional look."
+  },
+  "instructions_to_main_agent": [
+    "Initialize Tailwind config with the custom colors provided in the palette.",
+    "Add 'Work Sans' and 'IBM Plex Sans' from Google Fonts to the global index.css or index.html.",
+    "Use pure HTML+Tailwind for the auth page layout to ensure the split screen looks premium. Include the auth_hero image.",
+    "For the dashboard, use a left sidebar layout. Background of the app should be the 'default' background color (#F9F8F6), and widget cards should use the 'paper' color (#FFFFFF).",
+    "Integrate Chart.js for the dashboard visual charts (bar/pie) mapping to total contributions and project progress. Use the chart_palette.",
+    "Use Shadcn UI components for Tables, Dialogs, Selects, Dropdowns, and Inputs. Override their default styles to match the rounded-xl and subtle earthy borders.",
+    "Do NOT use 'Inter' font.",
+    "Add data-testid to every button, form input, and navigation link."
+  ]
+}
